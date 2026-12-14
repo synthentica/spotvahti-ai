@@ -21,8 +21,8 @@ All tools are read-only and return the data source and price check date.
 ## Install
 
 - **Claude Code:** `/plugin marketplace add synthentica/spotvahti-ai`, then `/plugin install spotvahti@spotvahti-ai`
-- **Claude (web/desktop):** Settings → Connectors → Add custom connector → `https://spotvahti.fi/mcp`
-- **ChatGPT:** add a custom connector with `https://spotvahti.fi/mcp`, or build a Custom GPT with the OpenAPI actions, see [chatgpt/README.md](chatgpt/README.md)
+- **Claude (web, desktop, mobile):** SpotVahti is in the Claude connectors directory. Open [Claude's connectors](https://claude.ai/customize/connectors), search for SpotVahti and choose Connect. Fallback: add a custom connector with the URL `https://spotvahti.fi/mcp`
+- **ChatGPT:** SpotVahti is an app in the ChatGPT app directory: [open SpotVahti in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b013df2baf48191bff8395e0627c08f). Developers can also add `https://spotvahti.fi/mcp` as a custom connector, see [chatgpt/README.md](chatgpt/README.md)
 - **Gemini CLI:** `gemini extensions install https://github.com/synthentica/spotvahti-ai`
 - **Any MCP client:** add `https://spotvahti.fi/mcp` as a remote (HTTP) server
 
