@@ -5,15 +5,15 @@
     "email": "info@spotvahti.fi"
   },
   "metadata": {
-    "description": "Finnish electricity contract comparison and spot price data from spotvahti.fi",
-    "version": "1.0.0"
+    "description": "Finnish electricity prices, EV charging, wind forecasts, grid conditions and electricity contracts.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "spotvahti",
       "source": "./plugins/spotvahti",
-      "description": "Compare Finnish electricity contracts (spot, fixed, hybrid) by yearly cost, look up supplier terms, spot price statistics and grid transmission fees.",
-      "version": "1.0.0",
+      "description": "Finnish electricity prices, EV charging, wind forecasts, grid conditions and electricity contracts.",
+      "version": "1.1.0",
       "category": "productivity",
       "homepage": "https://spotvahti.fi/en/ai/"
     }

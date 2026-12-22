@@ -1,7 +1,7 @@
 {
   "name": "spotvahti",
-  "version": "1.0.0",
-  "description": "Compare Finnish electricity contracts (spot/pörssisähkö, fixed and hybrid) by estimated yearly cost, look up supplier terms, realized spot price statistics and grid transmission fees. Data from spotvahti.fi and Energiavirasto / Sähkönhinta-palvelu (CC BY 4.0).",
+  "version": "1.1.0",
+  "description": "Finnish electricity prices, EV charging, wind forecasts, grid conditions and electricity contracts.",
   "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "SpotVahti",
